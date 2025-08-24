@@ -1,0 +1,41 @@
+ header {
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    padding: 10px 0px;
+    box-sizing: border-box;
+    position: unset;
+    .menu {
+  
+      nav {
+        ul {
+          list-style: none;
+          display: flex;
+          flex-flow: row nowrap;
+          justify-content: center;
+      
+          li {
+            width: fit-content;
+            &:hover {
+              background-color: unset;
+            }
+            a {
+              color: white;
+              text-decoration: none;
+              transition: 600ms;
+              &:hover {
+                color: blue;
+                transition: 600ms;
+              }
+            }
+          }
+        }
+      }
+    }
+  label[for="close"]{
+      display: none;
+  }
+  }
+  .button {
+    display: none;
+  }
